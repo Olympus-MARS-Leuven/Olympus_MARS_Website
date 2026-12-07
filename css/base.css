@@ -43,6 +43,43 @@ body::before {
     opacity: 0.4;
 }
 
+/* ── EVENT BANNER (top of every page) ── */
+.event-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    background: var(--orange);
+    color: #000;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-align: center;
+    transition: background 0.2s ease;
+}
+.event-banner:hover { background: #ff7f3f; }
+.event-banner-tag {
+    font-family: var(--font-head);
+    font-weight: 900;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: #000;
+    color: var(--orange);
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+.event-banner-text { font-weight: 600; }
+.event-banner-cta {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* ── HEADER ── */
 header {
     position: sticky;
