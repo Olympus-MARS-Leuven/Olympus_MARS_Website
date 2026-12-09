@@ -1,4 +1,4 @@
-# Olympus MARS website
+# Olympus MARS website 
 
 Website of Olympus MARS, the KU Leuven student team building a Mars rover for the European Rover Challenge 2027.
 Plain HTML, CSS and a little JavaScript. There is nothing to install and nothing to build.
