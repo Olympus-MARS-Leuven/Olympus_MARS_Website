@@ -4,178 +4,142 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Olympus Mars | KU Leuven Mars Rover Team</title>
-    <link rel="icon" type="image/jpg" href="assets/logos/team_logo.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+    <meta name="description" content="Olympus MARS is the KU Leuven student team building a Mars rover from the ground up for the European Rover Challenge 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Olympus MARS">
+    <meta property="og:title" content="Olympus Mars | KU Leuven Mars Rover Team">
+    <meta property="og:description" content="Olympus MARS is the KU Leuven student team building a Mars rover from the ground up for the European Rover Challenge 2027.">
+    <meta property="og:image" content="https://olympusmars.be/assets/images/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="assets/logos/logo_icon.png">
+    <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/exo-2-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<div id="site-header"></div>
-
-<section class="hero" id="home">
-    <div class="hero-bg-text">PEGASUS</div>
-
-    <div class="hero-eyebrow">
-        <div class="eyebrow-line"></div>
-        <span>KU Leuven · ERC 2027</span>
-        <div class="eyebrow-line"></div>
+<!-- EVENT BANNER: shown on every page, hides itself after the info session (see data-hide-after). Delete this block to remove it earlier. -->
+<a class="event-banner" data-hide-after="2026-12-14T22:00:00+01:00" href="https://forms.gle/5iWsu5LpnZNLNVbR7" target="_blank" rel="noopener noreferrer">
+    <span class="event-banner-tag">Info event</span>
+    <span class="event-banner-text">Want to join Olympus MARS? Come to our info session on Monday 14 December at 19:00 at Group T.</span>
+    <span class="event-banner-cta">Register &rarr;</span>
+</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="index.html" aria-label="Olympus MARS, home">
+            <img class="brand-icon" src="assets/logos/logo_icon.png" alt="" width="256" height="262">
+            <span class="brand-text">Olympus<br>Mars</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="main-nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="team.html">Teams</a><a href="partners.html">Partners</a><a href="news.html">News</a><a href="events.html">Events</a><a href="erc.html">ERC</a></nav>
+        <a class="btn btn-orange nav-cta" href="join.html">Join the team</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+        </button>
     </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Main (phone)">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="team.html">Teams</a>
+    <a href="partners.html">Partners</a>
+    <a href="news.html">News</a>
+    <a href="events.html">Events</a>
+    <a href="erc.html">ERC</a>
+    <a class="btn btn-orange" href="join.html">Join the team</a>
+</nav>
 
-    <img src="assets/images/main_image.jpg" alt="Olympus Mars Rover" class="hero-main-img">
+<main id="main">
 
-    <p class="hero-subtitle">Building a Mars rover from the ground up - Engineering the future of planetary exploration, one component at a time.</p>
-
-    <div class="hero-features">
-        <div class="feature-pill"><span class="first-letter">M</span>echatronics</div>
-        <div class="feature-pill"><span class="first-letter">A</span>utomation</div>
-        <div class="feature-pill"><span class="first-letter">R</span>obotics</div>
-        <div class="feature-pill"><span class="first-letter">S</span>ystems</div>
+<section class="rover-hero" id="home">
+    <div class="rover-hero-text">
+        <p class="eyebrow">KU Leuven University</p>
+        <h1 class="display hero-title"><span>Engineering</span><span>the <em class="o" style="font-style:normal">next</em></span><span>rover<i>.</i></span></h1>
+        <p class="hero-lead">Building a Mars rover from the ground up for ERC 2027.</p>
+        <div class="hero-actions">
+            <a class="btn btn-orange" href="#mission">Explore more</a>
+            <a class="btn btn-outline" href="team.html">Meet the team</a>
+        </div>
     </div>
-
-    <div class="hero-cta-group">
-        <a href="join.html" class="cta-btn primary">Join the Mission</a>
-        <a href="erc.html" class="cta-btn secondary">Learn About ERC →</a>
-    </div>
-
+    <img class="rover-hero-img" src="assets/images/rover.webp" width="1080" height="390" alt="The Olympus MARS rover on rocky Martian ground" fetchpriority="high">
 </section>
 
-<section class="mission-banner">
-    <p>Our mission is to design and build a Mars rover from the ground up, pioneering the first ERC team at KU Leuven and striving to compete at the European Rover Challenge in 2027.</p>
+<section class="intro" aria-labelledby="intro-title">
+    <img class="intro-photo" src="assets/images/join_background.jpg" width="1500" height="1000" alt="Team members working together around a table in the Olympus MARS room" loading="lazy">
+    <div class="intro-text">
+        <h2 class="display" id="intro-title">One mission. <span class="o">Many minds.</span></h2>
+        <p>Olympus MARS is a multidisciplinary student team at KU Leuven. We design and build a Mars rover from the ground up, pioneering the first ERC team at KU Leuven and striving to compete at the European Rover Challenge in 2027.</p>
+    </div>
 </section>
 
-<section class="section-container reveal" id="mission">
-    <div class="section-header">
-        <h2>OUR <em>MISSION</em></h2>
-        <div class="h-line"></div>
-    </div>
+<div class="rule-wrap"><div class="rule"></div></div>
+
+<section class="mission" id="mission" aria-labelledby="mission-title">
+    <h2 class="display" id="mission-title">Our <span class="o">mission.</span></h2>
     <div class="mission-grid">
-        <div class="mission-card reveal reveal-delay-1">
-            <div class="mission-card-img">
-                <img src="assets/images/student_experience.png" alt="Student Experience">
-            </div>
-            <div class="mission-card-body">
-                <h3>Student Experience</h3>
-                <p>We aim to create a hands-on engineering environment where students from diverse backgrounds collaborate to design and build a Mars rover from the ground up. Through real-world projects, testing, and iteration, members develop practical skills aligned with industry-level challenges.</p>
-            </div>
-        </div>
-        <div class="mission-card reveal reveal-delay-2">
-            <div class="mission-card-img">
-                <img src="assets/images/contribute_to_stem.png" alt="Contribute to STEM">
-            </div>
-            <div class="mission-card-body">
-                <h3>Contribute to STEM</h3>
-                <p>We are committed to strengthening engagement in STEM by involving students in robotics and space-focused initiatives. By promoting collaboration, curiosity, and initiative, we create opportunities to turn theoretical knowledge into practical impact.</p>
-            </div>
-        </div>
-        <div class="mission-card reveal reveal-delay-3">
-            <div class="mission-card-img">
-                <img src="assets/images/compete_in_erc.png" alt="Compete in ERC">
-            </div>
-            <div class="mission-card-body">
-                <h3>Compete in ERC</h3>
-                <p>Our focus is to develop a high-performance rover for the European Rover Challenge. By advancing our capabilities in autonomy, mobility, and system integration, we continuously push our engineering standards while competing with leading international teams.</p>
-            </div>
+        <article class="card mission-card">
+            <img src="assets/images/mission_student.jpg" width="632" height="306" alt="Two students working through a project at a table" loading="lazy">
+            <h3>Student Experience</h3>
+            <p>Students from diverse backgrounds design, build and test a Mars rover together, gaining hands-on experience with industry-level engineering challenges.</p>
+        </article>
+        <article class="card mission-card">
+            <img src="assets/images/mission_stem.jpg" width="632" height="306" alt="A team member designing a rover part on a laptop" loading="lazy">
+            <h3>Contribute to STEM</h3>
+            <p>We engage students in STEM through hands-on robotics and space projects, where they collaborate and put classroom knowledge to work.</p>
+        </article>
+        <article class="card mission-card">
+            <img src="assets/images/mission_erc.jpg" width="632" height="306" alt="Rovers at the European Rover Challenge" loading="lazy">
+            <h3>Compete in ERC</h3>
+            <p>We&rsquo;re building a high-performance rover for the European Rover Challenge, improving its autonomy, mobility and system integration.</p>
+        </article>
+    </div>
+</section>
+
+<section class="timeline" aria-labelledby="timeline-title">
+    <h2 class="visually-hidden" id="timeline-title">Our timeline</h2>
+    <ol class="tl">
+        <li class="tl-item is-done"><span class="tl-dot">1</span><span class="tl-when">Jun - Sep</span><span class="tl-what">Research</span></li>
+        <li class="tl-item is-now" aria-current="step"><span class="tl-dot">2</span><span class="tl-when">Oct - Dec</span><span class="tl-what">Prototyping (NOW)</span></li>
+        <li class="tl-item"><span class="tl-dot">3</span><span class="tl-when">Jan - Mar</span><span class="tl-what">Building</span></li>
+        <li class="tl-item"><span class="tl-dot">4</span><span class="tl-when">Apr - Aug</span><span class="tl-what">Optimizing</span></li>
+        <li class="tl-item"><span class="tl-dot">5</span><span class="tl-when">Sep</span><span class="tl-what">Competing</span></li>
+    </ol>
+</section>
+
+<section class="cta-band" aria-labelledby="cta-title">
+    <div class="cta-band-inner">
+        <h2 class="display" id="cta-title"><span>Your ideas.</span><span>Our next chapter.</span></h2>
+        <div class="cta-copy"><p>Be part of a multidisciplinary team, gain hands-on engineering experience and help take our rover to ERC 2027.</p></div>
+        <div class="cta-actions">
+            <a class="btn btn-orange" href="join.html">Join the team</a>
+            <a class="btn btn-orange" href="mailto:business@olympusmars.be?subject=Olympus%20MARS%20-%20Sponsorship">Become a sponsor</a>
         </div>
     </div>
 </section>
 
-<div class="stats-strip">
-    <div class="stat-item">
-        <h3 class="count-up" data-target="1">KUL</h3>
-        <p>University Team</p>
-    </div>
-    <div class="stat-item">
-        <h3>2026</h3>
-        <p>Launch Year</p>
-    </div>
-    <div class="stat-item">
-        <h3>ERC</h3>
-        <p>Competition</p>
-    </div>
-    <div class="stat-item">
-        <h3>2027</h3>
-        <p>Target Year</p>
-    </div>
-</div>
+</main>
 
-
-<section class="timeline-section reveal" id="timeline">
-    <div class="section-header">
-        <div class="h-line-left"></div>
-        <h2>TIMELINE</h2>
-        <div class="h-line"></div>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="brand" href="index.html" aria-label="Olympus MARS, home">
+            <img class="brand-icon" src="assets/logos/logo_icon.png" alt="" width="256" height="262">
+            <span class="brand-text">Olympus<br>Mars</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="footer-links" aria-label="Social media">
+            <a href="https://www.linkedin.com/company/olympus-mars" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/olympusmarsbe" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
     </div>
-    <div class="timeline-track">
-        <div class="timeline-line"></div>
-        <div class="timeline-points">
-            <div class="timeline-point active">
-                <div class="dot">1</div>
-                <div class="point-content">
-                    <h4>JUN - SEP</h4>
-                    <p>Research</p>
-                </div>
-            </div>
-            <div class="timeline-point current">
-                <div class="dot">2</div>
-                <div class="point-content">
-                    <h4>OCT - DEC</h4>
-                    <p>Prototyping (NOW)</p>
-                </div>
-            </div>
-            <div class="timeline-point inactive">
-                <div class="dot">3</div>
-                <div class="point-content">
-                    <h4>JAN - MAR</h4>
-                    <p>Building</p>
-                </div>
-            </div>
-            <div class="timeline-point inactive">
-                <div class="dot">4</div>
-                <div class="point-content">
-                    <h4>APR - AUG</h4>
-                    <p>Optimizing</p>
-                </div>
-            </div>
-            <div class="timeline-point inactive">
-                <div class="dot">5</div>
-                <div class="point-content">
-                    <h4>SEP</h4>
-                    <p>Competing</p>
-                </div>
-            </div>
-        </div>
+    <div class="footer-legal">
+        <a href="mailto:info@olympusmars.be">info@olympusmars.be</a>
+        <span>Andreas Vesaliusstraat 13, 3000 Leuven, Belgium</span>
+        <a href="privacy.html">Privacy</a>
+        <span>&copy; 2026 Olympus MARS, KU Leuven student team</span>
     </div>
-</section>
-
-<!-- MEET THE TEAM SECTION -->
-<section class="cta-section reveal" style="background: var(--bg-dark); border-top: 1px solid var(--border);">
-    <div class="cta-inner">
-        <p class="eyebrow">The minds behind the mission</p>
-        <h2>MEET THE <em>TEAM</em></h2>
-        <p>From mechanical engineers to astrobiology researchers, our diverse team from KU Leuven is united by a single goal: building a rover for the future of space exploration.</p>
-        <div class="cta-buttons">
-            <a href="team.html" class="cta-btn primary">View the Roster</a>
-        </div>
-    </div>
-</section>
-
-<!-- CTA SECTION -->
-<section class="cta-section reveal">
-    <div class="cta-inner">
-        <p class="eyebrow">Ready to launch?</p>
-        <h2>BE PART OF THE <em>MISSION</em></h2>
-        <p>Whether you're a student eager to build something real, or a company looking to support the next generation of engineers — there's a place for you on the Olympus MARS team.</p>
-        <div class="cta-buttons">
-            <a href="https://kaput-hortensia-40e.notion.site/19833b1d3fbe837397868116f0cd611e?pvs=105" target="_blank" rel="noopener noreferrer" class="cta-btn primary">Apply as a Student</a>
-            <a href="mailto:business@olympusmars.be?subject=Olympus%20MARS%20-%20Sponsorship" class="cta-btn secondary" style="border-color: var(--blue); color: var(--blue);">Become a Sponsor</a>
-        </div>
-    </div>
-</section>
-
-<div id="site-footer"></div>
+</footer>
 
 <script src="js/common.js"></script>
 </body>

@@ -60,7 +60,7 @@
             color: var(--orange);
             letter-spacing: 8px;
             line-height: 0.9;
-            text-shadow: 0 0 80px rgba(235,110,42,0.4);
+            text-shadow: 0 0 80px rgba(234,107,39,0.4);
             animation: fadeUp 0.8s ease 0.1s both;
         }
 
@@ -137,7 +137,7 @@
         }
 
 .join-card:hover {
-            border-color: rgba(235,110,42,0.3);
+            border-color: rgba(234,107,39,0.3);
             box-shadow: var(--glow-o);
         }
 
@@ -147,7 +147,7 @@
         }
 
 .join-card.sponsors-card:hover {
-            border-color: rgba(38,176,229,0.3);
+            border-color: rgba(7,150,242,0.3);
             box-shadow: var(--glow-b);
         }
 
@@ -163,8 +163,8 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: var(--orange-dim);
-            border: 1px solid rgba(235,110,42,0.3);
+            background: #000;
+            border: 1px solid rgba(234,107,39,0.3);
             color: var(--orange);
             font-family: var(--font-head);
             font-size: 0.65rem;
@@ -176,8 +176,8 @@
         }
 
 .card-label.blue-label {
-            background: rgba(38,176,229,0.1);
-            border-color: rgba(38,176,229,0.3);
+            background: #000;
+            border-color: rgba(7,150,242,0.3);
             color: var(--blue);
         }
 
@@ -249,7 +249,7 @@
         }
 
 .sponsors-card .card-visual img {
-            border-color: rgba(38,176,229,0.3);
+            border-color: rgba(7,150,242,0.3);
         }
 
 .btn-cta {
@@ -257,7 +257,7 @@
             width: 100%;
             padding: 13px 20px;
             background-color: var(--blue);
-            color: white;
+            color: #000;
             text-decoration: none;
             font-family: var(--font-head);
             font-weight: 700;
@@ -269,23 +269,23 @@
             border: none;
             cursor: pointer;
             transition: all 0.25s ease;
-            box-shadow: 0 4px 20px rgba(38,176,229,0.2);
+            box-shadow: 0 4px 20px rgba(7,150,242,0.2);
         }
 
 .btn-cta:hover {
             background-color: #3fc3f7;
-            box-shadow: 0 4px 30px rgba(38,176,229,0.4);
+            box-shadow: 0 4px 30px rgba(7,150,242,0.4);
             transform: translateY(-2px);
         }
 
 .btn-cta.orange {
             background-color: var(--orange);
-            box-shadow: 0 4px 20px rgba(235,110,42,0.2);
+            box-shadow: 0 4px 20px rgba(234,107,39,0.2);
         }
 
 .btn-cta.orange:hover {
             background-color: #ff7f3f;
-            box-shadow: 0 4px 30px rgba(235,110,42,0.4);
+            box-shadow: 0 4px 30px rgba(234,107,39,0.4);
         }
 
 .card-caption {
@@ -315,7 +315,7 @@
 
 .perk-card:hover {
             transform: translateY(-6px);
-            border-color: rgba(235,110,42,0.3);
+            border-color: rgba(234,107,39,0.3);
             box-shadow: var(--glow-o);
         }
 
@@ -324,7 +324,7 @@
             margin-bottom: 14px;
         }
 
-.perk-card h4 {
+.perk-card h3 {
             font-family: var(--font-head);
             font-size: 0.8rem;
             font-weight: 700;
@@ -388,8 +388,6 @@
     .hero { height: 50vh; }
     .hero-content h1 { font-size: clamp(2rem, 15vw, 4rem); letter-spacing: 3px; }
     .hero-content { padding: 0 5vw 40px; }
-    .hero-eyebrow { order: 1; margin-top: 12px; margin-bottom: 0; }
-    .hero-content h1 { order: 0; }
     .perks-grid { grid-template-columns: 1fr; gap: 14px; }
     .sponsor-perks { grid-template-columns: 1fr; }
     .section-header h2 { font-size: 1.15rem; letter-spacing: 1.5px; }
@@ -397,4 +395,71 @@
     .card-visual { flex-direction: column; align-items: center; padding: 24px; }
     .card-visual img { width: 100px; height: 100px; }
     .btn-cta { width: 100%; }
+}
+
+/* ============================================================
+   NEW DESIGN (Canva): Anton titles, rounded buttons and cards.
+   These rules come last on purpose, so they win over the older ones above.
+   ============================================================ */
+.hero-content h1 {
+    font-family: var(--f-display); font-weight: 400; letter-spacing: 0; line-height: 0.95; text-transform: uppercase;
+    font-size: clamp(64px, 11vw, 220px); color: var(--ink); text-shadow: none;
+}
+.hero-content h1 em { color: var(--orange); font-style: normal; }
+.hero-content h1 i { color: var(--blue); font-style: normal; }
+.hero-eyebrow span { font-weight: 400; letter-spacing: 0.02em; font-size: max(14px, calc(36*var(--u))); text-transform: uppercase; }
+.eyebrow-line { display: none; }
+.section-header h2 {
+    font-family: var(--f-display); font-weight: 400; letter-spacing: 0; text-transform: uppercase; line-height: 1;
+    font-size: max(36px, calc(84*var(--u))); color: var(--ink); white-space: normal;
+}
+.btn-cta { border-radius: max(14px, calc(26*var(--u))); font-family: var(--f-body); font-weight: 600; font-size: max(18.7px, calc(33.3*var(--u))); letter-spacing: 0; text-transform: none; padding: 15px 24px; }
+.btn-cta.orange { color: var(--on-orange); font-weight: 700; }
+.join-card, .perk-card { border-radius: 28px; }
+.join-card { border-color: rgba(234, 107, 39, 0.35); }
+
+@media (max-width: 900px) {
+    .section-header h2 { font-size: clamp(32px, 9vw, 56px); }
+}
+
+@media (max-width: 900px) {
+    .tagline-bar p { text-wrap: balance; letter-spacing: 1.5px; }
+}
+
+/* the small orange line above "JOIN US" sits on a photo: darker bottom and a soft shadow keep it readable */
+.hero-overlay { background: linear-gradient(to top, rgba(0,0,0,0.94) 0%, rgba(0,0,0,0.72) 30%, rgba(0,0,0,0.28) 62%, transparent 86%); }
+.hero-eyebrow span { text-shadow: 0 0 14px rgba(0,0,0,0.95), 0 1px 3px rgba(0,0,0,0.9); }
+
+/* ============================================================
+   CENTRED LAYOUT (v1.7). Titles sit in the middle with a line on each side,
+   and the two big cards are centred. The old left/right zig-zag is gone.
+   ============================================================ */
+.sections-wrapper { max-width: 1280px; margin-inline: auto; }
+.section-header { justify-content: center; }
+.section-header h2 { text-align: center; flex: 0 1 auto; }
+.h-line, .h-line-left { min-width: 24px; }
+.join-card, .join-card.sponsors-card { max-width: 1000px; margin-inline: auto; }
+
+/* offer cards: a round icon (students) or a picture (sponsors) on top */
+.perk-icon {
+    display: grid; place-items: center; width: 72px; height: 72px; margin-bottom: 18px;
+    border-radius: 50%; background: var(--orange-dim); font-size: 0;
+}
+.perk-svg { width: 38px; height: 38px; fill: none; stroke: var(--orange); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+.perk-photo { width: 100%; aspect-ratio: 632 / 306; object-fit: cover; border-radius: 14px; margin-bottom: 20px; }
+.perk-photo.on-dark { object-fit: contain; background: radial-gradient(120% 140% at 50% 100%, #4A2511 0%, #1A1210 55%, #111 100%); }
+
+/* blue (sponsor) variant: this replaces the inline styles that used to sit in the HTML */
+.perk-card.blue { border-color: rgba(7, 150, 242, 0.3); }
+.perk-card.blue:hover { border-color: rgba(7, 150, 242, 0.6); box-shadow: var(--glow-b); }
+.perk-card.blue h3 { color: var(--blue); }
+
+/* wider side column, so "Partner with Us" stays on one line */
+@media (min-width: 769px) { .card-visual { width: 290px; } }
+
+@media (max-width: 768px) {
+    .section-header { flex-wrap: nowrap; justify-content: center; margin-bottom: 28px; }
+    .h-line, .h-line-left { display: none; }
+    .perk-icon { width: 64px; height: 64px; margin-bottom: 14px; }
+    .perk-svg { width: 34px; height: 34px; }
 }

@@ -1,13 +1,86 @@
-.team-container { padding: 60px 8vw; max-width: 1200px; margin: 0 auto; }
+/* ============================================================
+   TEAM.CSS - the Teams page. Sizes: see the note in base.css.
+   ============================================================ */
 
-.dept-title { font-family: var(--font-head); color: var(--orange); font-size: 1.5rem; margin: 40px 0 20px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+/* ── Title over the team photo ── */
+.team-hero {
+    max-width: 2560px; margin: 0 auto;
+    min-height: calc(789*var(--u));
+    background: #000 url("../assets/images/team_photo.jpg") center calc(-234*var(--u)) / 100% auto no-repeat;
+    display: flex; justify-content: center; align-items: flex-start;
+    padding: 0 calc(40*var(--u));
+}
+.team-hero h1 { font-size: calc(123.3*var(--u)); line-height: 1.1; text-align: center; margin-top: calc(-6*var(--u)); }
+.team-hero h1 i { font-style: normal; color: var(--blue); }
 
-.member-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+/* ── Sections 01 to 04 ── */
+.team-body { max-width: 2560px; margin: 0 auto; padding: 0 calc(59*var(--u)) calc(70*var(--u)); }
+.team-block { padding: calc(36*var(--u)) 0 calc(6*var(--u)); }
+.team-block + .team-block { position: relative; margin-top: calc(18*var(--u)); padding-top: calc(40*var(--u)); }
+.team-block + .team-block::before { content: ""; position: absolute; top: 0; left: calc(28*var(--u)); right: calc(28*var(--u)); height: max(1px, calc(2*var(--u))); background: var(--line); }
+.team-title { font-size: calc(72.4*var(--u)); display: flex; gap: 0.26em; padding-left: calc(28*var(--u)); }
+.team-title .num { color: var(--orange); white-space: nowrap; }
+.team-sub { margin: calc(46*var(--u)) 0 0 calc(28*var(--u)); font-size: max(14px, calc(30*var(--u))); letter-spacing: 0.08em; }
+.team-title + .member-grid { margin-top: calc(34*var(--u)); }
+.team-sub + .member-grid { margin-top: calc(30*var(--u)); }
+.member-grid { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; }
+.member { width: 20%; padding: 0 calc(8*var(--u)) calc(52*var(--u)); text-align: center; }
+.member .avatar {
+    display: grid; place-items: center; overflow: hidden;
+    width: calc(320*var(--u)); aspect-ratio: 1; margin: 0 auto; border-radius: 50%;
+    background: var(--card);
+    border: max(1px, calc(2*var(--u))) solid rgba(234, 107, 39, 0.4);
+    box-shadow: 0 0 calc(90*var(--u)) rgba(234, 107, 39, 0.3);
+    font-family: var(--f-ui); font-weight: 700; font-size: calc(96*var(--u)); letter-spacing: 0.04em;
+    color: rgba(234, 107, 39, 0.8);
+}
+.member .avatar img { width: 100%; height: 100%; object-fit: cover; }
+/* Hover: the circle lights up. It works the same later, when a real photo replaces the initials. */
+@media (hover: hover) {
+    .member .avatar { transition: box-shadow .3s ease, border-color .3s ease, background-color .3s ease, color .3s ease; }
+    .member .avatar img { transition: filter .3s ease; }
+    .member:hover .avatar {
+        border-color: var(--orange); background-color: #2A2A2A; color: #FFA066;
+        box-shadow: 0 0 calc(40*var(--u)) rgba(234, 107, 39, 0.55), 0 0 calc(150*var(--u)) rgba(234, 107, 39, 0.65);
+    }
+    .member:hover .avatar img { filter: brightness(1.12) saturate(1.08); }
+}
+.member .pos { display: block; margin-top: calc(24*var(--u)); font-family: var(--f-ui); font-weight: 700; font-size: max(14px, calc(33.1*var(--u))); line-height: 1.2; color: var(--blue); }
+.member .pos, .member .name { overflow-wrap: anywhere; }
+.member .name { display: block; margin-top: calc(6*var(--u)); font-family: var(--f-ui); font-weight: 400; font-size: max(13px, calc(25.5*var(--u))); line-height: 1.25; color: var(--ink); }
 
-.member-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; text-align: center; }
+/* ── Find your place in the team ── */
+.team-cta {
+    max-width: 2560px; margin: 0 auto; min-height: calc(386*var(--u));
+    background: #000 url("../assets/images/mars_band.jpg") right center / cover no-repeat;
+    display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+    padding: calc(40*var(--u)) calc(46*var(--u));
+}
+.team-cta h2 { font-size: calc(120.3*var(--u)); line-height: 1.05; }
+.team-cta h2 i { font-style: normal; color: var(--blue); }
+.team-cta .btn { margin-top: calc(34*var(--u)); min-width: calc(568*var(--u)); }
 
-.member-name { font-family: var(--font-head); font-size: 1rem; color: #fff; }
-
-.member-role { font-size: 0.85rem; color: var(--text-grey); margin: 6px 0 12px; }
-
-.member-links a { color: var(--blue); text-decoration: none; font-size: 0.8rem; margin: 0 6px; }
+/* ── Phone and small tablet ── */
+@media (max-width: 900px) {
+    .team-hero {
+        min-height: 0; padding: 18px 20px 62vw;
+        background-size: 150% auto; background-position: 50% 100%;
+    }
+    .team-hero h1 { font-size: clamp(38px, 11.5vw, 80px); margin-top: 0; line-height: 1.04; }
+    .team-body { padding: 0 14px 40px; }
+    .team-block { padding: 30px 0 0; }
+    .team-block + .team-block { margin-top: 16px; padding-top: 30px; }
+    .team-title { font-size: clamp(32px, 9vw, 56px); padding-left: 6px; }
+    .team-sub { margin: 30px 0 0 6px; font-size: 0.9rem; }
+    .team-title + .member-grid, .team-sub + .member-grid { margin-top: 22px; }
+    .member { width: 50%; padding: 0 6px 30px; }
+    .member .avatar { width: min(40vw, 190px); font-size: clamp(32px, 9vw, 54px); }
+    .member .pos { margin-top: 12px; font-size: 1rem; }
+    .member .name { font-size: 0.92rem; margin-top: 3px; }
+    .team-cta { min-height: 0; padding: 70px 20px; background-position: 70% center; }
+    .team-cta h2 { font-size: clamp(38px, 11vw, 70px); }
+    .team-cta .btn { min-width: 0; width: 100%; margin-top: 24px; }
+}
+@media (min-width: 600px) and (max-width: 900px) {
+    .member { width: 33.333%; }
+}

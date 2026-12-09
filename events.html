@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Olympus Mars</title>
+    <meta name="description" content="Upcoming events of Olympus MARS, the KU Leuven student team building a Mars rover for the European Rover Challenge 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Olympus MARS">
+    <meta property="og:title" content="Events | Olympus Mars">
+    <meta property="og:description" content="Upcoming events of Olympus MARS, the KU Leuven student team building a Mars rover for the European Rover Challenge 2027.">
+    <meta property="og:image" content="https://olympusmars.be/assets/images/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="assets/logos/logo_icon.png">
+    <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/exo-2-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/news.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- EVENT BANNER: shown on every page, hides itself after the info session (see data-hide-after). Delete this block to remove it earlier. -->
+<a class="event-banner" data-hide-after="2026-12-14T22:00:00+01:00" href="https://forms.gle/5iWsu5LpnZNLNVbR7" target="_blank" rel="noopener noreferrer">
+    <span class="event-banner-tag">Info event</span>
+    <span class="event-banner-text">Want to join Olympus MARS? Come to our info session on Monday 14 December at 19:00 at Group T.</span>
+    <span class="event-banner-cta">Register &rarr;</span>
+</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="index.html" aria-label="Olympus MARS, home">
+            <img class="brand-icon" src="assets/logos/logo_icon.png" alt="" width="256" height="262">
+            <span class="brand-text">Olympus<br>Mars</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="team.html">Teams</a><a href="partners.html">Partners</a><a href="news.html">News</a><a href="events.html" aria-current="page">Events</a><a href="erc.html">ERC</a></nav>
+        <a class="btn btn-orange nav-cta" href="join.html">Join the team</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Main (phone)">
+    <a href="index.html">Home</a>
+    <a href="team.html">Teams</a>
+    <a href="partners.html">Partners</a>
+    <a href="news.html">News</a>
+    <a href="events.html" aria-current="page">Events</a>
+    <a href="erc.html">ERC</a>
+    <a class="btn btn-orange" href="join.html">Join the team</a>
+</nav>
+
+<main id="main">
+
+<div class="page-head">
+    <p class="eyebrow">Events</p>
+    <h1 class="display">Experience the <span class="o">mission</span><i>.</i></h1>
+</div>
+
+<div class="feed">
+    <!-- Featured event. It hides itself after the info session (data-hide-after) and the message below appears instead. -->
+    <article class="card feature" id="info-session" data-hide-after="2026-12-14T22:00:00+01:00">
+        <img class="feature-img" src="assets/images/join_background.jpg" width="1500" height="1000" alt="Team members working together around a table" loading="lazy">
+        <div class="feature-body">
+            <p class="eyebrow">Upcoming event</p>
+            <h2 class="display">Info session.</h2>
+            <p>Want to join Olympus MARS? Come and meet the team and find out how to get involved.</p>
+            <div class="feature-foot">
+                <ul class="meta">
+                    <li class="when">Monday 14 December 2026, 19:00</li>
+                    <li class="where">Group T, Andreas Vesaliusstraat 13, Leuven</li>
+                </ul>
+                <a class="btn btn-orange has-arrow" href="https://forms.gle/5iWsu5LpnZNLNVbR7" target="_blank" rel="noopener noreferrer">Register</a>
+            </div>
+        </div>
+    </article>
+    <div class="card empty" hidden data-show-after="2026-12-14T22:00:00+01:00">
+        <div>
+            <h3>No event is planned right now.</h3>
+            <p>We announce new events here and on social media. Follow us on LinkedIn and Instagram to hear first.</p>
+        </div>
+        <div class="row">
+            <a class="btn btn-orange" href="https://www.linkedin.com/company/olympus-mars" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-outline" href="https://www.instagram.com/olympusmarsbe" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+    </div>
+</div>
+
+<div class="feed-rule"><div class="rule"></div></div>
+
+<div class="feed">
+    <h2 class="display section-title" id="next-title">What&rsquo;s <span class="o">next.</span></h2>
+    <!-- To add an event, copy one whole <li class="card event-row">...</li> block below and change the picture, title, text, date, place and button. -->
+    <ul class="event-list">
+        <li class="card event-row">
+            <img src="assets/images/mission_erc.jpg" width="632" height="306" alt="Rovers at the European Rover Challenge" loading="lazy">
+            <span class="vline" aria-hidden="true"></span>
+            <div class="event-text">
+                <h3 class="display">European Rover Challenge 2027.</h3>
+                <p>The competition we are building our rover for.</p>
+            </div>
+            <span class="vline" aria-hidden="true"></span>
+            <div class="event-side">
+                <ul class="meta">
+                    <li class="when">Dates to be announced</li>
+                    <li class="where">Kraków, Poland</li>
+                </ul>
+                <a class="btn btn-orange has-arrow" href="erc.html">About ERC</a>
+            </div>
+        </li>
+    </ul>
+</div>
+<div class="feed-end"></div>
+
+</main>
+
+<footer class="site-footer has-line">
+    <div class="footer-inner">
+        <a class="brand" href="index.html" aria-label="Olympus MARS, home">
+            <img class="brand-icon" src="assets/logos/logo_icon.png" alt="" width="256" height="262">
+            <span class="brand-text">Olympus<br>Mars</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="footer-links" aria-label="Social media">
+            <a href="https://www.linkedin.com/company/olympus-mars" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/olympusmarsbe" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+    </div>
+    <div class="footer-legal">
+        <a href="mailto:info@olympusmars.be">info@olympusmars.be</a>
+        <span>Andreas Vesaliusstraat 13, 3000 Leuven, Belgium</span>
+        <a href="privacy.html">Privacy</a>
+        <span>&copy; 2026 Olympus MARS, KU Leuven student team</span>
+    </div>
+</footer>
+
+<script src="js/common.js"></script>
+</body>
+</html>

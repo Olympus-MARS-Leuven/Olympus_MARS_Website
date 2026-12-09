@@ -1,0 +1,27 @@
+/* ============================================================
+   EXTRA.CSS - the Privacy and 404 pages.
+   Colours and fonts come from css/base.css.
+   ============================================================ */
+
+/* ── Privacy text ── */
+.prose { max-width: 960px; margin: 0; padding: calc(60*var(--u)) calc(37*var(--u)) 110px; }
+.prose h2 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: max(28px, calc(52*var(--u))); line-height: 1.05; margin: 44px 0 12px; color: var(--ink); }
+.prose h2:first-of-type { margin-top: 28px; }
+.prose p, .prose li { color: var(--text-grey); line-height: 1.75; margin-bottom: 12px; font-size: 1.05rem; }
+.prose ul { padding-left: 22px; }
+.prose strong { color: var(--ink); }
+.prose a { color: var(--blue); text-underline-offset: 3px; }
+.prose a:hover { color: var(--orange); }
+.prose .updated { color: var(--text-muted); font-size: 0.95rem; }
+
+/* ── 404 ── */
+.not-found { min-height: 62vh; display: grid; place-items: center; text-align: center; padding: 70px 24px; }
+.not-found .code { font-family: var(--f-display); font-size: clamp(110px, 20vw, 330px); line-height: 0.9; color: var(--orange); }
+.not-found h1 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(34px, 5.4vw, 90px); line-height: 1; margin-top: 10px; }
+.not-found p { color: var(--text-grey); font-size: 1.15rem; margin-top: 16px; }
+.not-found .btn-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 30px; }
+
+@media (max-width: 900px) {
+    .prose { padding: 28px 20px 80px; }
+    .prose h2 { margin-top: 36px; }
+}

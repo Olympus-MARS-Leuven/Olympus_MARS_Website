@@ -1,43 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ERC | Olympus Mars</title>
-<link rel="icon" type="image/jpg" href="assets/logos/team_logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/base.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERC | Olympus Mars</title>
+    <meta name="description" content="The European Rover Challenge (ERC) is one of the world&#x27;s most prestigious space robotics competitions. Olympus MARS is building its first rover for ERC 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Olympus MARS">
+    <meta property="og:title" content="ERC | Olympus Mars">
+    <meta property="og:description" content="The European Rover Challenge (ERC) is one of the world&#x27;s most prestigious space robotics competitions. Olympus MARS is building its first rover for ERC 2027.">
+    <meta property="og:image" content="https://olympusmars.be/assets/images/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="assets/logos/logo_icon.png">
+    <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/exo-2-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/erc.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- HEADER -->
-<div id="site-header"></div>
+<!-- EVENT BANNER: shown on every page, hides itself after the info session (see data-hide-after). Delete this block to remove it earlier. -->
+<a class="event-banner" data-hide-after="2026-12-14T22:00:00+01:00" href="https://forms.gle/5iWsu5LpnZNLNVbR7" target="_blank" rel="noopener noreferrer">
+    <span class="event-banner-tag">Info event</span>
+    <span class="event-banner-text">Want to join Olympus MARS? Come to our info session on Monday 14 December at 19:00 at Group T.</span>
+    <span class="event-banner-cta">Register &rarr;</span>
+</a>
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="index.html" aria-label="Olympus MARS, home">
+            <img class="brand-icon" src="assets/logos/logo_icon.png" alt="" width="256" height="262">
+            <span class="brand-text">Olympus<br>Mars</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="team.html">Teams</a><a href="partners.html">Partners</a><a href="news.html">News</a><a href="events.html">Events</a><a href="erc.html" aria-current="page">ERC</a></nav>
+        <a class="btn btn-orange nav-cta" href="join.html">Join the team</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" aria-label="Main (phone)">
+    <a href="index.html">Home</a>
+    <a href="team.html">Teams</a>
+    <a href="partners.html">Partners</a>
+    <a href="news.html">News</a>
+    <a href="events.html">Events</a>
+    <a href="erc.html" aria-current="page">ERC</a>
+    <a class="btn btn-orange" href="join.html">Join the team</a>
+</nav>
 
-<!-- HERO: triptych -->
-<div class="hero">
-  <div class="hero-inner">
-    <div class="hero-panel">
-      <img src="https://roverchallenge.eu/wp-content/uploads/2021/05/ERC-Rover-is-working-on-Mars-Yard.jpg" class="hero-img" alt="ERC Rover on Mars Yard">
-    </div>
-    <div class="hero-panel">
-      <img src="https://roverchallenge.eu/wp-content/uploads/2020/08/aaa.png" class="hero-img-erc" alt="ERC Competition">
-      <div class="hero-center-title">
-      </div>
-    </div>
-    <div class="hero-panel">
-      <img src="https://i0.wp.com/www.groundstation.space/wp-content/uploads/2023/05/image_processing20230517-3930444-1hh8xge.jpg?resize=850,560&ssl=1" class="hero-img" alt="Rover Competition">
-    </div>
-  </div>
-</div>
+<main id="main">
+
+
+<!-- HERO: Mars with the ERC logo -->
+<section class="erc-hero" aria-label="European Rover Challenge">
+    <img class="erc-planet" src="assets/images/erc_planet.webp" width="1237" height="1300" alt="" fetchpriority="high">
+    <h1><img class="erc-logo" src="assets/images/erc_logo.webp" width="528" height="164" alt="European Rover Challenge"></h1>
+</section>
 
 <!-- WHAT IS ERC -->
 <div style="background: var(--bg-dark);">
   <section class="what-is-erc reveal" id="what-is-erc">
     <div class="section-header">
-      <h2>WHAT IS <em>ERC</em>?</h2>
+      <h2>WHAT&rsquo;S <em>ERC</em>?</h2>
       <div class="h-line"></div>
     </div>
 
@@ -103,7 +130,7 @@
 <div class="location-strip">
   <div class="location-left">
     <h3>Upcoming Finals</h3>
-    <p>Krakow, Poland<br>4-6 September 2026</p>
+    <p>ERC 2027<br>Kraków, Poland<br>Dates to be announced</p>
   </div>
   <div class="location-right">
     <div class="loc-stat">
@@ -134,58 +161,58 @@
     <div class="tasks-hint">Tap a task to learn more</div>
 
     <div class="tasks-grid">
-      <div class="task-card reveal reveal-d1" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d1" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/navigation.svg">
+          <img src="assets/tasks_icons/navigation.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Navigation</div>
         <div class="task-desc">Master the terrain. The navigation task challenges teams to build a rover that can autonomously move through a Mars-like environment, detect and avoid obstacles, and reach a series of target points with precision and reliability.</div>
       </div>
-      <div class="task-card reveal reveal-d2" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d2" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/droning.svg">
+          <img src="assets/tasks_icons/droning.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Droning</div>
         <div class="task-desc">Take exploration into the air. The droning task adds an entirely new dimension to the mission by challenging teams to deploy an autonomous drone that takes off, scans the terrain, identifies probes on the ground, and lands precisely on a designated target area.</div>
       </div>
-      <div class="task-card reveal reveal-d3" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d3" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/probing.svg">
+          <img src="assets/tasks_icons/probing.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Probing</div>
         <div class="task-desc">Recover what was left behind. The probing task challenges teams to locate probes in the terrain, pick them up, and bring them back safely, turning the mission into a fast-paced test of mobility, strategy, and precision handling.</div>
       </div>
-      <div class="task-card reveal reveal-d4" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d4" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/maintenance.svg">
+          <img src="assets/tasks_icons/maintenance.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Maintenance</div>
         <div class="task-desc">Repair the mission. The maintenance task challenges teams to design a highly capable, precise and reliable robotic arm to operate a control panel and execute a complex sequence of repair-style actions.</div>
       </div>
-      <div class="task-card reveal reveal-d1" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d1" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/surface_sampling.svg">
+          <img src="assets/tasks_icons/surface_sampling.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Surface Sampling</div>
         <div class="task-desc">Capture Martian surface. The surface sampling task challenges rovers to recognize target samples, execute a controlled pickup, and manage collected material on board with the precision expected from a real exploration mission.</div>
       </div>
-      <div class="task-card reveal reveal-d2" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d2" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/deep_sampling.svg">
+          <img src="assets/tasks_icons/deep_sampling.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Deep Sampling</div>
         <div class="task-desc">Search beneath the surface. The deep sampling task challenges teams to design a system capable of drilling into the ground, extracting subsurface material, and doing so with the precision and robustness required for a real planetary mission.</div>
       </div>
-      <div class="task-card reveal reveal-d3" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d3" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/exploration.svg">
+          <img src="assets/tasks_icons/exploration.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Exploration</div>
         <div class="task-desc">Turn exploration into science. The exploration task challenges teams to study geological material on a Martian landing site, develop their own hypothesis about the region, and send their rover out to collect the required data to accept or reject their theory.</div>
       </div>
-      <div class="task-card reveal reveal-d4" onclick="toggleTask(this)">
+      <div class="task-card reveal reveal-d4" role="button" tabindex="0" aria-expanded="false">
         <div class="task-icon">
-          <img src="assets/tasks_icons/astro_bio.svg">
+          <img src="assets/tasks_icons/astro_bio.svg" width="100" height="100" alt="">
         </div>
         <div class="task-name">Astro-Bio</div>
         <div class="task-desc">Find extraterrestrial life. The Astro-Bio task challenges teams to study the provided documentation, identify the most promising measurement site for signs of life, retrieve a liquid sample for further analysis, and assess the potential for biological activity based on the data collected.</div>
@@ -261,10 +288,30 @@
 </section>
 
 <!-- FOOTER -->
-<div id="site-footer"></div>
+
+</main>
+
+<footer class="site-footer has-line">
+    <div class="footer-inner">
+        <a class="brand" href="index.html" aria-label="Olympus MARS, home">
+            <img class="brand-icon" src="assets/logos/logo_icon.png" alt="" width="256" height="262">
+            <span class="brand-text">Olympus<br>Mars</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="footer-links" aria-label="Social media">
+            <a href="https://www.linkedin.com/company/olympus-mars" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/olympusmarsbe" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+    </div>
+    <div class="footer-legal">
+        <a href="mailto:info@olympusmars.be">info@olympusmars.be</a>
+        <span>Andreas Vesaliusstraat 13, 3000 Leuven, Belgium</span>
+        <a href="privacy.html">Privacy</a>
+        <span>&copy; 2026 Olympus MARS, KU Leuven student team</span>
+    </div>
+</footer>
 
 <script src="js/common.js"></script>
 <script src="js/erc.js"></script>
-
 </body>
 </html>

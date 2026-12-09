@@ -1,165 +1,9 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-.hero {
-    position: relative;
-    height: 78vh;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    background: #000;
-  }
-
-.hero-inner {
-    display: flex;
-    width: 100%;
-    height: 88%;
-    gap: 0;
-    background: transparent;
-    padding: 0;
-    position: relative;
-    overflow: hidden;
-  }
-
-.hero-inner::before,
-  .hero-inner::after {
-    content: '';
-    position: absolute;
-    left: 0; right: 0;
-    height: 4px;
-    background: var(--orange);
-    z-index: 5;
-    box-shadow: 0 0 18px rgba(235,110,42,0.6);
-  }
-
-.hero-inner::before { top: 0; }
-
-.hero-inner::after  { bottom: 0; }
-
-.hero-panel {
-    flex: 1;
-    position: relative;
-    overflow: hidden;
-    background: #040608;
-  }
-
-.hero-panel:nth-child(1) {
-    clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);
-    z-index: 3;
-    flex: 1.08;
-  }
-
-.hero-panel:nth-child(2) {
-    clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);
-    margin-left: -3%;
-    z-index: 2;
-    flex: 1.18;
-  }
-
-.hero-panel:nth-child(3) {
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-    margin-left: -9%;
-    z-index: 1;
-    flex: 1.18;
-  }
-
-.hero-panel:nth-child(1)::after,
-  .hero-panel:nth-child(2)::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: none;
-    /* SVG diagonal line from top-right (91%) to bottom-right (100%) matching clip-path */
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Cline x1='100%25' y1='0' x2='91%25' y2='100%25' stroke='%23eb6e2a' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E");
-    pointer-events: none;
-    z-index: 5;
-    filter: drop-shadow(0 0 5px rgba(235,110,42,0.9));
-  }
-
-.hero-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    top: 50%; left: 50%;
-    transform: translate(-50%, -50%);
-    filter: brightness(0.6) saturate(0.7);
-    transition: filter 0.4s ease, transform 0.6s ease;
-  }
-
-.hero-img-erc {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    top: 50%; left:42%;
-    transform: translate(-50%, -50%);
-    filter: brightness(0.6) saturate(0.7);
-    transition: filter 0.4s ease, transform 0.6s ease;
-  }
-
-.hero-panel:hover .hero-img {
-    filter: brightness(0.75) saturate(1);
-    transform: translate(-50%, -50%) scale(1.04);
-  }
-
-.hero-panel:hover .hero-img-erc {
-    filter: brightness(0.75) saturate(1);
-    transform: translate(-50%, -50%) scale(1.04);
-  }
-
-.hero-panel-label {
-    position: absolute;
-    bottom: 24px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-family: var(--font-head);
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 3px;
-    color: rgba(255,255,255,0.6);
-    text-transform: uppercase;
-    z-index: 2;
-    white-space: nowrap;
-    transition: color 0.3s;
-  }
-
-.hero-panel:hover .hero-panel-label { color: var(--orange); }
-
-.hero-center-title {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    z-index: 3;
-    pointer-events: none;
-  }
-
-.hero-center-title h1 {
-    font-family: var(--font-head);
-    font-size: clamp(3rem, 8vw, 7rem);
-    font-weight: 900;
-    color: var(--orange);
-    letter-spacing: 10px;
-    text-shadow: 0 0 60px rgba(235,110,42,0.5), 0 4px 20px rgba(0,0,0,0.8);
-    line-height: 1;
-    animation: fadeUp 0.8s ease both;
-  }
-
-.hero-center-title p {
-    font-family: var(--font-head);
-    font-size: 0.65rem;
-    letter-spacing: 5px;
-    color: rgba(255,255,255,0.5);
-    margin-top: 12px;
-    animation: fadeUp 0.8s ease 0.2s both;
-  }
-
-@keyframes fadeUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
+/* ── Hero: Mars with the ERC logo (from the Canva design) ── */
+.erc-hero { position: relative; overflow: hidden; max-width: 2560px; margin: 0 auto; height: calc(1332*var(--u)); background: #000; }
+.erc-planet { position: absolute; left: calc(69*var(--u)); top: calc(-412*var(--u)); width: calc(1863*var(--u)); max-width: none; height: auto; }
+.erc-logo { position: absolute; left: calc(315*var(--u)); top: calc(317*var(--u)); width: calc(1264*var(--u)); max-width: none; height: auto; }
 
 .what-is-erc {
     padding: 100px 8vw;
@@ -187,7 +31,7 @@
 .h-line {
     flex: 1;
     height: 1px;
-    background: linear-gradient(to right, rgba(235,110,42,0.4), transparent);
+    background: linear-gradient(to right, rgba(234,107,39,0.4), transparent);
   }
 
 .erc-layout {
@@ -222,7 +66,7 @@
 
 .tag {
     padding: 7px 16px;
-    border: 1px solid rgba(235,110,42,0.3);
+    border: 1px solid rgba(234,107,39,0.3);
     border-radius: 4px;
     font-family: var(--font-head);
     font-size: 0.62rem;
@@ -231,11 +75,6 @@
     background: var(--orange-dim);
     text-transform: uppercase;
     transition: all 0.2s;
-  }
-
-.tag:hover {
-    background: rgba(235,110,42,0.2);
-    border-color: var(--orange);
   }
 
 .erc-stats {
@@ -256,7 +95,7 @@
   }
 
 .stat-box:hover {
-    border-color: rgba(235,110,42,0.3);
+    border-color: rgba(234,107,39,0.3);
     box-shadow: var(--glow-o);
   }
 
@@ -339,7 +178,7 @@
   .task-card.active::after { transform: scaleX(1); }
 
 .task-card:hover {
-    border-color: rgba(235,110,42,0.3);
+    border-color: rgba(234,107,39,0.3);
     transform: translateY(-5px);
     box-shadow: var(--glow-o);
   }
@@ -396,7 +235,7 @@
     left: 20px;
     right: 20px;
     height: 2px;
-    background: linear-gradient(to right, var(--orange) 10%, rgba(235,110,42,0.15) 100%);
+    background: linear-gradient(to right, var(--orange) 10%, rgba(234,107,39,0.15) 100%);
   }
 
 .timeline-nodes {
@@ -423,7 +262,7 @@
     height: 22px;
     border-radius: 50%;
     background: var(--bg-dark);
-    border: 2px solid rgba(235,110,42,0.35);
+    border: 2px solid rgba(234,107,39,0.35);
     margin-bottom: 18px;
     transition: all 0.3s;
     position: relative;
@@ -456,7 +295,7 @@
     width: 30px;
     height: 30px;
     margin-top: -4px;
-    box-shadow: 0 0 20px rgba(235,110,42,0.6);
+    box-shadow: 0 0 20px rgba(234,107,39,0.6);
     animation: nodePulse 2s ease-in-out infinite;
     font-size: 14px;
   }
@@ -477,8 +316,8 @@
 .timeline-node.blue .node-label { color: var(--blue); }
 
 @keyframes nodePulse {
-    0%, 100% { box-shadow: 0 0 10px rgba(235,110,42,0.4); }
-    50% { box-shadow: 0 0 25px rgba(235,110,42,0.8); }
+    0%, 100% { box-shadow: 0 0 10px rgba(234,107,39,0.4); }
+    50% { box-shadow: 0 0 25px rgba(234,107,39,0.8); }
   }
 
 @keyframes nodePulseBlue {
@@ -530,7 +369,7 @@
     font-family: var(--font-head);
     font-size: 0.68rem;
     letter-spacing: 4px;
-    color: rgba(0,0,0,0.5);
+    color: rgba(0,0,0,0.85);
     margin-bottom: 10px;
   }
 
@@ -563,7 +402,7 @@
 
 .loc-stat .lbl {
     font-size: 0.78rem;
-    color: rgba(0,0,0,0.6);
+    color: rgba(0,0,0,0.85);
     font-weight: 600;
     margin-top: 4px;
     letter-spacing: 1px;
@@ -586,15 +425,6 @@
 
 .icon-label { font-size: 1.1rem; min-width: 22px; margin-top: 2px; }
 @media (max-width: 768px) {
-    .hero { height: 60vh; }
-    .hero-panel:nth-child(1),
-    .hero-panel:nth-child(3) { display: none; }
-    .hero-panel:nth-child(2) {
-      clip-path: none;
-      margin-left: 0;
-      flex: 1;
-    }
-    .hero-panel:nth-child(2)::after { display: none; }
     .what-is-erc { padding: 70px 6vw; }
     .erc-layout { grid-template-columns: 1fr; gap: 40px; }
     .section-header { flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
@@ -618,8 +448,6 @@
 }
 
 @media (max-width: 480px) {
-    .hero { height: 50vh; }
-    .hero-center-title h1 { font-size: clamp(2.5rem, 14vw, 5rem); letter-spacing: 6px; }
     .what-is-erc { padding: 55px 5vw; }
     .section-header h2 { font-size: 1.15rem; letter-spacing: 1.5px; }
     .erc-stats { grid-template-columns: 1fr; }
@@ -639,3 +467,35 @@
     .erc-tags { gap: 8px; }
     .tag { font-size: 0.58rem; padding: 5px 12px; }
 }
+
+/* ============================================================
+   NEW DESIGN (Canva): Anton titles, Mars hero, rounded cards.
+   These rules come last on purpose, so they win over the older ones above.
+   ============================================================ */
+.section-header h2 {
+    font-family: var(--f-display); font-weight: 400; letter-spacing: 0; text-transform: uppercase; line-height: 1;
+    font-size: max(40px, calc(100*var(--u))); color: var(--ink); white-space: normal;
+}
+.section-header h2 em { color: var(--orange); font-style: normal; }
+.h-line { background: linear-gradient(to right, var(--line), transparent); }
+.stat-box, .task-card, .location-strip { border-color: rgba(234, 107, 39, 0.35); }
+.stat-box { border-radius: 24px; }
+
+@media (max-width: 900px) {
+    .erc-hero { height: auto; padding: 8vw 0 10vw; display: grid; place-items: center; }
+    .erc-planet { position: relative; left: auto; top: auto; width: 118vw; max-width: none; margin: -14vw 0 -22vw; }
+    .erc-logo { position: absolute; left: 50%; top: 50%; width: 78vw; transform: translate(-50%, -50%); }
+    .section-header h2 { font-size: clamp(36px, 10vw, 64px); }
+}
+
+/* numbers inside the filled timeline dots: black passes the contrast rule, white does not */
+.timeline-node.active .node-dot, .timeline-node.blue .node-dot-blue { color: #000; font-weight: 700; }
+.erc-hero h1 { margin: 0; font-size: 0; line-height: 0; }
+.task-card { cursor: pointer; }
+
+/* Optional picture inside an open task tile:
+   <img class="task-pic" src="assets/images/task_navigation.jpg" width="600" height="400" alt="...">
+   put it right after the <div class="task-desc"> line of that tile. It only shows when the tile is open. */
+.task-pic { display: none; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; margin-top: 4px; }
+.task-card.active .task-pic { display: block; }
+
